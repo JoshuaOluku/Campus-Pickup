@@ -66,7 +66,7 @@ export default function OrderTrackingPage() {
     <div className="min-h-screen bg-off-white p-4 pb-20">
       <div className="max-w-sm mx-auto">
         <header className="mb-6">
-          <h1 className="text-2xl font-bold text-campus-blue">My Orders</h1>
+          <h1 className="text-2xl font-bold text-[#4c12a8]">My Orders</h1>
           <p className="text-slate-muted text-sm">Track your active and past orders.</p>
         </header>
 
@@ -90,14 +90,14 @@ export default function OrderTrackingPage() {
                     <span className={`inline-block px-2 py-1 rounded-full text-xs font-semibold capitalize ${getStatusColor(order.status)}`}>
                       {order.status.replace('_', ' ')}
                     </span>
-                    <p className="font-bold text-campus-blue mt-1">{formatPrice(order.total_price)}</p>
+                    <p className="font-bold text-[#4c12a8] mt-1">{formatPrice(order.total_price)}</p>
                   </div>
                 </div>
 
                 {expandedOrderId === order.id && (
                   <div className="border-t border-soft-slate p-4 bg-off-white">
                     <div className="flex flex-col items-center text-center">
-                      {order.pickup_token ? <><p className="text-sm text-slate-muted mb-2">Show this code at pickup</p><div className="bg-white p-3 rounded-lg shadow-sm border border-soft-slate mb-3"><QRCodeSVG value={order.pickup_token} size={120} /></div><p className="text-3xl font-mono font-bold text-campus-blue tracking-widest">{order.pickup_token}</p></> : <p className="rounded-lg bg-orange-50 p-3 text-sm text-orange-800">Payment is not yet confirmed. Your pickup code will appear here once payment is successful.</p>}
+                      {order.pickup_token ? <><p className="text-sm text-slate-muted mb-2">Show this code at pickup</p><div className="bg-white p-3 rounded-lg shadow-sm border border-soft-slate mb-3"><QRCodeSVG value={order.pickup_token} size={120} /></div><p className="text-3xl font-mono font-bold text-[#4c12a8] tracking-widest">{order.pickup_token}</p></> : <p className="rounded-lg bg-orange-50 p-3 text-sm text-orange-800">Payment is not yet confirmed. Your pickup code will appear here once payment is successful.</p>}
                       <div className="mt-4 w-full text-left bg-surface p-3 rounded-lg border border-soft-slate">
                         <p className="text-xs text-slate-muted flex items-center gap-1">
                           <Clock className="w-3 h-3" /> Pickup Slot

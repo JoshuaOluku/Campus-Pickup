@@ -17,9 +17,9 @@ export default function PaymentPage() {
   return (
     <main className="min-h-screen bg-[#f5f7fa] px-4 py-8 text-slate-800">
       <div className="mx-auto max-w-lg">
-        <button onClick={() => navigate('/cart')} className="mb-5 inline-flex items-center gap-2 text-sm font-semibold text-[#123b5d]"><ArrowLeft size={18}/> Back to cart</button>
+        <button onClick={() => navigate('/cart')} className="mb-5 inline-flex items-center gap-2 text-sm font-semibold text-[#4c12a8]"><ArrowLeft size={18}/> Back to cart</button>
         <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl">
-          <header className="bg-[#123b5d] px-6 py-5 text-white">
+          <header className="bg-[#4c12a8] px-6 py-5 text-white">
             <p className="text-xs font-bold uppercase tracking-[.18em] text-blue-200">Piklo</p>
             <h1 className="mt-1 text-2xl font-bold">Checkout</h1>
             <p className="mt-1 text-sm text-blue-100">Choose how you would normally pay.</p>
@@ -35,11 +35,11 @@ export default function PaymentPage() {
             {!paymentComplete ? (
               <>
                 <div className="mb-5 grid grid-cols-2 gap-3">
-                  <button onClick={() => setMethod('transfer')} className={`rounded-xl border-2 p-4 text-left transition ${method === 'transfer' ? 'border-[#123b5d] bg-blue-50' : 'border-slate-200 hover:border-slate-300'}`}>
-                    <Building2 className="mb-3 text-[#123b5d]" size={22}/><span className="block font-bold">Bank transfer</span><span className="text-xs text-slate-500">Demo account view</span>
+                  <button onClick={() => setMethod('transfer')} className={`rounded-xl border-2 p-4 text-left transition ${method === 'transfer' ? 'border-[#4c12a8] bg-blue-50' : 'border-slate-200 hover:border-slate-300'}`}>
+                    <Building2 className="mb-3 text-[#4c12a8]" size={22}/><span className="block font-bold">Bank transfer</span><span className="text-xs text-slate-500">Demo account view</span>
                   </button>
-                  <button onClick={() => setMethod('card')} className={`rounded-xl border-2 p-4 text-left transition ${method === 'card' ? 'border-[#123b5d] bg-blue-50' : 'border-slate-200 hover:border-slate-300'}`}>
-                    <CreditCard className="mb-3 text-[#123b5d]" size={22}/><span className="block font-bold">Card</span><span className="text-xs text-slate-500">Demo card view</span>
+                  <button onClick={() => setMethod('card')} className={`rounded-xl border-2 p-4 text-left transition ${method === 'card' ? 'border-[#4c12a8] bg-blue-50' : 'border-slate-200 hover:border-slate-300'}`}>
+                    <CreditCard className="mb-3 text-[#4c12a8]" size={22}/><span className="block font-bold">Card</span><span className="text-xs text-slate-500">Demo card view</span>
                   </button>
                 </div>
 
@@ -56,7 +56,7 @@ export default function PaymentPage() {
                 ) : (
                   <div className="rounded-xl border border-slate-200 p-4">
                     <div className="mb-3 flex items-center justify-between"><h2 className="font-bold">Card payment</h2><span className="rounded-full bg-amber-100 px-2 py-1 text-[10px] font-bold text-amber-800">PREVIEW</span></div>
-                    <div className="rounded-xl bg-gradient-to-br from-[#123b5d] to-[#23658a] p-5 text-white shadow-lg">
+                    <div className="rounded-xl bg-gradient-to-br from-[#4c12a8] to-[#6d28d9] p-5 text-white shadow-lg">
                       <div className="flex items-center justify-between"><span className="text-xs tracking-widest text-blue-100">CAMPUS PICK-UP</span><CreditCard size={25}/></div>
                       <p className="mt-8 text-xl tracking-[.2em]">•••• •••• •••• ••••</p>
                       <div className="mt-5 flex justify-between text-xs text-blue-100"><span>TEST CARDHOLDER</span><span>MM/YY</span></div>
@@ -65,17 +65,17 @@ export default function PaymentPage() {
                   </div>
                 )}
 
-                <button onClick={() => setPaymentComplete(true)} className="mt-6 w-full rounded-xl bg-[#123b5d] py-4 font-bold text-white transition hover:bg-[#174c73]">Pay now (demo)</button>
+                <button onClick={() => setPaymentComplete(true)} className="mt-6 w-full rounded-xl bg-[#4c12a8] py-4 font-bold text-white transition hover:bg-[#5b21b6]">Pay now (demo)</button>
                 <p className="mt-3 text-center text-xs text-slate-400">Order reference: {reference.slice(0, 12)} · No payment gateway connected</p>
               </>
             ) : (
               <div className="py-2 text-center">
                 <div className="mx-auto mb-4 grid h-16 w-16 place-items-center rounded-full bg-emerald-100 text-emerald-700"><CheckCircle2 size={36}/></div>
                 <span className="rounded-full bg-amber-100 px-3 py-1 text-xs font-extrabold tracking-wide text-amber-800">SIMULATED PAYMENT</span>
-                <h2 className="mt-4 text-2xl font-extrabold text-[#123b5d]">Payment completed!</h2>
+                <h2 className="mt-4 text-2xl font-extrabold text-[#4c12a8]">Payment completed!</h2>
                 <p className="mx-auto mt-2 max-w-sm text-sm leading-6 text-slate-600">This is a successful demo state for testing the checkout experience. No money was charged or transferred, and the order has not been marked as paid.</p>
                 <div className="mx-auto mt-6 max-w-xs rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-                  <div className="mb-3 flex items-center justify-center gap-2 text-sm font-bold text-[#123b5d]"><QrCode size={18}/> Demo order QR code</div>
+                  <div className="mb-3 flex items-center justify-center gap-2 text-sm font-bold text-[#4c12a8]"><QrCode size={18}/> Demo order QR code</div>
                   <div className="mx-auto flex w-fit rounded-xl border border-slate-200 bg-white p-3">
                     <QRCodeSVG value={qrValue} size={190} level="H" includeMargin />
                   </div>
@@ -83,7 +83,7 @@ export default function PaymentPage() {
                   <p className="mt-2 rounded-lg bg-amber-50 px-3 py-2 text-xs font-bold text-amber-800">DEMO QR — NOT VALID FOR PICKUP</p>
                 </div>
                 <p className="mt-4 text-xs text-slate-500">Selected method: {method === 'transfer' ? 'Bank transfer (demo)' : 'Card (demo)'}</p>
-                <button onClick={() => navigate('/orders')} className="mt-6 w-full rounded-xl bg-[#123b5d] py-4 font-bold text-white">View my orders</button>
+                <button onClick={() => navigate('/orders')} className="mt-6 w-full rounded-xl bg-[#4c12a8] py-4 font-bold text-white">View my orders</button>
                 <button onClick={() => setPaymentComplete(false)} className="mt-3 text-sm font-semibold text-slate-500 underline">Back to payment options</button>
               </div>
             )}
@@ -98,7 +98,7 @@ export default function PaymentPage() {
             <div className="mb-4 grid h-12 w-12 place-items-center rounded-full bg-amber-100 text-amber-700"><ShieldAlert size={24}/></div>
             <h2 id="demo-warning-title" className="text-xl font-extrabold text-slate-900">Please do not make a payment</h2>
             <p className="mt-2 text-sm leading-6 text-slate-600">You are viewing a simulated checkout. Tapping Pay now will only display a demo success screen and QR code. Do not transfer money or enter real card details.</p>
-            <button onClick={() => setShowNotice(false)} className="mt-5 w-full rounded-xl bg-[#123b5d] py-3 font-bold text-white">I understand</button>
+            <button onClick={() => setShowNotice(false)} className="mt-5 w-full rounded-xl bg-[#4c12a8] py-3 font-bold text-white">I understand</button>
           </div>
         </div>
       )}

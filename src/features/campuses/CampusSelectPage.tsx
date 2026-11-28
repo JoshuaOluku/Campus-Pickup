@@ -49,13 +49,13 @@ export default function CampusSelectPage() {
     <main className="min-h-screen bg-[#f7f8fa] px-4 py-10">
       <div className="mx-auto mb-6 flex max-w-xl items-center justify-between">
         <button type="button" onClick={() => navigate('/login')} className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-slate-700 hover:border-orange-300"><ArrowLeft size={16}/> Back</button>
-        <button type="button" onClick={() => navigate('/')} className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-[#123b5d] hover:border-orange-300"><Home size={16}/> Home</button>
+        <button type="button" onClick={() => navigate('/')} className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-[#4c12a8] hover:border-orange-300"><Home size={16}/> Home</button>
       </div>
       <section className="mx-auto max-w-xl">
         <div className="mb-8 text-center">
           <span className="mx-auto mb-4 grid h-14 w-14 place-items-center rounded-2xl bg-orange-100 text-orange-600"><MapPin size={27}/></span>
           <p className="text-xs font-bold uppercase tracking-[.18em] text-orange-600">Where are you ordering?</p>
-          <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-[#123b5d]">Choose your campus</h1>
+          <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-[#4c12a8]">Choose your campus</h1>
           <p className="mt-2 text-sm text-slate-500">We’ll show you vendors and pickup options available at your campus.</p>
         </div>
         {error && <p role="alert" className="mb-4 rounded-xl bg-red-50 p-3 text-sm text-red-700">{error}</p>}

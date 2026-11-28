@@ -8,29 +8,44 @@ interface Category { id: string; name: string }
 interface Product { id: string; name: string; description: string; price: number; category_id: string; image_url: string | null }
 interface Vendor { id: string; name: string; description: string; avg_prep_time_minutes?: number }
 
-const foodPhotos = {
-  meal: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?w=720&auto=format&fit=crop&q=85',
-  burger: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=720&auto=format&fit=crop&q=85',
-  pizza: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?w=720&auto=format&fit=crop&q=85',
-  chicken: 'https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=720&auto=format&fit=crop&q=85',
-  pasta: 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=720&auto=format&fit=crop&q=85',
-  salad: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=720&auto=format&fit=crop&q=85',
-  sandwich: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=720&auto=format&fit=crop&q=85',
-  drink: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=720&auto=format&fit=crop&q=85',
-  dessert: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=720&auto=format&fit=crop&q=85'
+const foodPhotos:Record<string,string> = {
+  'hello rice':'https://www.calabardelicacy.com.ng/src/assets/img/photos/pizza.png',
+  'rice and stew':'https://www.calabardelicacy.com.ng/src/assets/img/photos/pizza.png',
+  'fried rice & chicken':'https://glovo.dhmedia.io/image/stores-glovo/stores/9f4f2ef666c59e161788adfb874aba3e1e3c14fb73c9619ee584920dc9d70750?t=W3siYXV0byI6eyJxIjoibG93In19LHsicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6MTI4MCwiaGVpZ2h0IjoxMjB9fV0%3D',
+  'jollof rice & beef':'https://mama-t.de/cdn/shop/files/Jolloff-Rice_1-1_v2-min.jpg?v=1695461210',
+  'pounded yam & egusi':'https://primary.jwwb.nl/public/j/w/n/temp-qwphjddvlwejcxdsfxpj/image-high.png',
+  'chin chin':'https://images.squarespace-cdn.com/content/v1/6446c38b8d45c913ff83d504/1682373134979-0RQ74EI45CWX5AJBMPYL/Chin_Chin.jpeg?format=2500w',
+  'meat pie':'https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/nigerian_meat_pie.jpg',
+  'indomie carton':'https://cdn.rexolia.com/media/afronellys/product_images/indomie_chicken-4.jpg',
+  'biscuits pack':'https://www.supermart.ng/cdn/shop/files/SPNY307.jpg?v=1688699027',
+  'chicken & chips':'https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=900&auto=format&fit=crop&q=85',
+  'chips':'https://hips.hearstapps.com/hmg-prod/images/tasty-french-fries-on-plate-on-wooden-table-royalty-free-image-523488914-1551911192.jpg?crop=0.625xw%3A0.938xh%3B0.375xw%2C0.0259xh&resize=1200%3A%2A',
+  'doughnut':'https://tb-static.uber.com/prod/image-proc/processed_images/903b8fbd926fad861a3d81d9391bd14b/30be7d11a3ed6f6183354d1933fbb6c7.jpeg',
+  'muffin':'https://europortal.europastry.com/catalog_images/images/21570.jpg',
+  'sandwich':'https://d1w7312wesee68.cloudfront.net/Qgg_YBbvsoYs_xDhYh7NZy-s6ZgBkydvG4LCTEplkeo/resize%3Afit%3A720%3A720/plain/s3%3A/toasttab/restaurants/restaurant-285696000000000000/menu/items/2/item-1400000004172368362_1771613427.jpg',
+  'bread loaf':'https://www.bakersdelight.com.au/cdn/shop/collections/1039.webp?v=1762684225&width=3840',
+  'milo':'https://store.mba101badminton.com/cdn/shop/files/MBA-Retail-Beverages-Nestle-Milo-ActiveGo.png?v=1752991380&width=1445',
+  'tea':'https://semeiniy.kz/wa-data/public/shop/products/91/53/125391/images/68388/68388.970.jpg',
+  'malt drink':'https://static.wixstatic.com/media/667e45_8b47ea44df524cb6a078ff336db69eee~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/667e45_8b47ea44df524cb6a078ff336db69eee~mv2.png',
+  'bottled water':'https://thegridfoodmarket.com/cdn/shop/products/Water_8cd439b9-8e5b-4551-9b18-1eb4f712963c.jpg?v=1637819273',
+  'water 50cl':'https://thegridfoodmarket.com/cdn/shop/products/Water_8cd439b9-8e5b-4551-9b18-1eb4f712963c.jpg?v=1637819273',
+  'coke 50cl':'https://noreco.fr/wp-content/uploads/2020/11/coca-50-cl.jpeg',
+  'energy drink':'https://signalytics.ai/wp-content/uploads/2025/05/amazon-product-image-main.png',
+  'iced coffee':'https://images.deliveryhero.io/image/global-menu-service/TB_OM/vendor/761467/product/d0e401eb-0270-47a7-a1ef-2647a45ef274.jpg',
+  'hot latte':'https://www.latifebelgrad.com/images/items/latte.jpg'
 }
 function imageFor(product: Product) {
   if (product.image_url) return product.image_url
-  const name = product.name.toLowerCase()
-  if (/burger|beef|cheese/.test(name)) return foodPhotos.burger
-  if (/pizza/.test(name)) return foodPhotos.pizza
-  if (/chicken|grill|roast|suya/.test(name)) return foodPhotos.chicken
-  if (/pasta|noodle|spaghetti|macaroni/.test(name)) return foodPhotos.pasta
-  if (/salad|vegetable|fruit/.test(name)) return foodPhotos.salad
-  if (/sandwich|shawarma|wrap|snack|toast/.test(name)) return foodPhotos.sandwich
-  if (/drink|juice|smoothie|coffee|tea|water|malt|soda/.test(name)) return foodPhotos.drink
-  if (/cake|dessert|pastry|doughnut|donut|pancake/.test(name)) return foodPhotos.dessert
-  return foodPhotos.meal
+  const name = product.name.trim().toLowerCase()
+  if (foodPhotos[name]) return foodPhotos[name]
+  if (/burger/.test(name)) return 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=720&auto=format&fit=crop&q=85'
+  if (/pizza/.test(name)) return 'https://images.unsplash.com/photo-1513104890138-7c749659a591?w=720&auto=format&fit=crop&q=85'
+  if (/chicken|grill|roast|suya/.test(name)) return foodPhotos['chicken & chips']
+  if (/noodle|indomie/.test(name)) return foodPhotos['indomie carton']
+  if (/coffee/.test(name)) return foodPhotos['iced coffee']
+  if (/tea/.test(name)) return foodPhotos.tea
+  if (/drink|juice|smoothie|water|malt|soda/.test(name)) return foodPhotos['malt drink']
+  return foodPhotos['rice and stew']
 }
 
 export default function VendorMenuPage() {

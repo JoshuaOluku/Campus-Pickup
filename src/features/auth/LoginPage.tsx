@@ -52,7 +52,7 @@ export default function LoginPage() {
 
   return (
     <main className="min-h-screen bg-[#f7f8fa] lg:grid lg:grid-cols-2">
-      <section className="relative hidden overflow-hidden bg-[#123b5d] p-12 text-white lg:flex lg:flex-col lg:justify-between">
+      <section className="relative hidden overflow-hidden bg-[#4c12a8] p-12 text-white lg:flex lg:flex-col lg:justify-between">
         <div className="absolute -right-28 -top-24 h-96 w-96 rounded-full bg-orange-400/20 blur-3xl" />
         <div className="absolute -bottom-32 -left-20 h-96 w-96 rounded-full bg-sky-300/10 blur-3xl" />
         <Link to="/login" className="relative flex items-center gap-3 text-xl font-extrabold tracking-tight">
@@ -71,7 +71,7 @@ export default function LoginPage() {
       <section className="flex min-h-screen items-center justify-center px-5 py-10 sm:px-8">
         <div className="w-full max-w-md">
           <div className="mb-8 lg:hidden">
-            <Link to="/login" className="inline-flex items-center gap-2 text-lg font-extrabold text-[#123b5d]"><img src="/piklo-mark.svg" alt="" className="h-10 w-10 rounded-xl" />Piklo</Link>
+            <Link to="/login" className="inline-flex items-center gap-2 text-lg font-extrabold text-[#4c12a8]"><img src="/piklo-mark.svg" alt="" className="h-10 w-10 rounded-xl" />Piklo</Link>
           </div>
           <div className="mb-8">
             <p className="mb-2 text-sm font-bold uppercase tracking-[0.16em] text-orange-600">{isSignUp ? 'Get started' : 'Welcome back'}</p>
@@ -80,8 +80,8 @@ export default function LoginPage() {
           </div>
 
           <div className="mb-6 grid grid-cols-2 rounded-xl bg-slate-100 p-1">
-            <button type="button" onClick={() => { setIsSignUp(false); setError(''); setNotice('') }} className={`rounded-lg py-2.5 text-sm font-bold transition ${!isSignUp ? 'bg-white text-[#123b5d] shadow-sm' : 'text-slate-500'}`}>Sign in</button>
-            <button type="button" onClick={() => { setIsSignUp(true); setError(''); setNotice('') }} className={`rounded-lg py-2.5 text-sm font-bold transition ${isSignUp ? 'bg-white text-[#123b5d] shadow-sm' : 'text-slate-500'}`}>Create account</button>
+            <button type="button" onClick={() => { setIsSignUp(false); setError(''); setNotice('') }} className={`rounded-lg py-2.5 text-sm font-bold transition ${!isSignUp ? 'bg-white text-[#4c12a8] shadow-sm' : 'text-slate-500'}`}>Sign in</button>
+            <button type="button" onClick={() => { setIsSignUp(true); setError(''); setNotice('') }} className={`rounded-lg py-2.5 text-sm font-bold transition ${isSignUp ? 'bg-white text-[#4c12a8] shadow-sm' : 'text-slate-500'}`}>Create account</button>
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-4">
@@ -97,7 +97,7 @@ export default function LoginPage() {
             <button disabled={loading} type="submit" className="flex w-full items-center justify-center gap-2 rounded-xl bg-orange-500 py-3.5 font-bold text-white shadow-lg shadow-orange-500/20 transition hover:bg-orange-600 disabled:cursor-not-allowed disabled:opacity-60">{loading ? 'Please wait...' : isSignUp ? 'Create account' : 'Sign in'} {!loading && <ArrowRight size={18} />}</button>
           </form>
           {isSignUp && <p className="mt-4 text-xs leading-5 text-slate-400">By creating an account, you agree to use Piklo responsibly. You can choose your campus in the next step.</p>}
-          <div className="mt-8 border-t border-slate-200 pt-5 text-center"><a href="https://form.typeform.com/to/HomcqhOf" target="_blank" rel="noreferrer" className="text-sm font-semibold text-[#123b5d] hover:text-orange-600">Share your feedback</a><p className="mt-1 text-xs text-slate-400">Help us make Piklo better.</p></div>
+          <div className="mt-8 border-t border-slate-200 pt-5 text-center"><a href="https://form.typeform.com/to/HomcqhOf" target="_blank" rel="noreferrer" className="text-sm font-semibold text-[#4c12a8] hover:text-orange-600">Share your feedback</a><p className="mt-1 text-xs text-slate-400">Help us make Piklo better.</p></div>
         </div>
       </section>
     </main>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Piklo mark</title>
+  <rect width="128" height="128" rx="30" fill="#F5F0FF"/>
+  <path d="M28 34h44c22 0 36 13 36 32S94 98 72 98H55v-19h17c11 0 17-5 17-13s-6-13-17-13H47v45H28V34Z" fill="#5B21B6"/>
+  <path d="M13 56h36l-13-13 13-13 31 31-31 31-13-13 13-13H13V56Z" fill="#F97316"/>
+</svg>

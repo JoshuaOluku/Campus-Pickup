@@ -12,7 +12,7 @@ export default function PaymentPage() {
   const [showNotice, setShowNotice] = useState(true)
   const [paymentComplete, setPaymentComplete] = useState(false)
   const reference = orderId && orderId !== 'demo' ? orderId : 'CP-DEMO-2026'
-  const qrValue = `CAMPUS-PICKUP-DEMO|ORDER:${reference}|STATUS:SIMULATED|NOT-VALID-FOR-PICKUP`
+  const qrValue = `PIKLO-DEMO|ORDER:${reference}|STATUS:SIMULATED|NOT-VALID-FOR-PICKUP`
 
   return (
     <main className="min-h-screen bg-[#f5f7fa] px-4 py-8 text-slate-800">
@@ -20,7 +20,7 @@ export default function PaymentPage() {
         <button onClick={() => navigate('/cart')} className="mb-5 inline-flex items-center gap-2 text-sm font-semibold text-[#123b5d]"><ArrowLeft size={18}/> Back to cart</button>
         <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl">
           <header className="bg-[#123b5d] px-6 py-5 text-white">
-            <p className="text-xs font-bold uppercase tracking-[.18em] text-blue-200">Campus Pick-Up</p>
+            <p className="text-xs font-bold uppercase tracking-[.18em] text-blue-200">Piklo</p>
             <h1 className="mt-1 text-2xl font-bold">Checkout</h1>
             <p className="mt-1 text-sm text-blue-100">Choose how you would normally pay.</p>
           </header>
@@ -48,7 +48,7 @@ export default function PaymentPage() {
                     <div className="mb-3 flex items-center justify-between"><h2 className="font-bold">Bank transfer details</h2><span className="rounded-full bg-amber-100 px-2 py-1 text-[10px] font-bold text-amber-800">SAMPLE ONLY</span></div>
                     <div className="space-y-3 rounded-lg bg-slate-50 p-4 text-sm">
                       <div className="flex justify-between gap-4"><span className="text-slate-500">Bank</span><strong>Demo Bank (not a real bank)</strong></div>
-                      <div className="flex justify-between gap-4"><span className="text-slate-500">Account name</span><strong>Campus Pick-Up Demo</strong></div>
+                      <div className="flex justify-between gap-4"><span className="text-slate-500">Account name</span><strong>Piklo Demo</strong></div>
                       <div className="flex justify-between gap-4"><span className="text-slate-500">Account number</span><strong className="text-amber-800">XXXX XXXX XX</strong></div>
                       <p className="border-t border-slate-200 pt-3 text-xs font-semibold text-amber-800">No valid account details are provided. DO NOT TRANSFER.</p>
                     </div>

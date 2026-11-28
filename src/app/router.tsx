@@ -9,8 +9,11 @@ import CartReviewPage from '../features/cart/CartReviewPage'
 import PaymentPage from '../features/checkout/PaymentPage'
 import OrderTrackingPage from '../features/orders/OrderTrackingPage'
 import AdminDashboard from '../features/admin/AdminDashboard'
+import { VendorPortalEntry, VendorPortalDashboard } from '../features/vendors/VendorPortal'
 
 export const router = createBrowserRouter([
+  { path: '/vendor-portal', element: <VendorPortalEntry /> },
+  { path: '/vendor-portal/dashboard', element: <VendorPortalDashboard /> },
   { 
     path: '/login', 
     element: <LoginPage /> 

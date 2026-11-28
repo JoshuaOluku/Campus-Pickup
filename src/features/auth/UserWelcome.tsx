@@ -13,7 +13,7 @@ export default function UserWelcome() {
       setReturning(false)
       return
     }
-    const key = `campus-pickup-welcomed-${user.id}`
+    const key = `piklo-welcomed-${user.id}`
     const hasVisited = window.localStorage.getItem(key) === 'true'
     if (hasVisited) {
       setReturning(true)
@@ -37,7 +37,7 @@ export default function UserWelcome() {
           <div className="relative w-full max-w-sm rounded-3xl bg-white p-7 text-center shadow-2xl">
             <button type="button" onClick={() => setShowWelcome(false)} aria-label="Close welcome message" className="absolute right-4 top-4 rounded-full p-2 text-slate-400 hover:bg-slate-100"><X size={18}/></button>
             <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-orange-100 text-orange-600"><Sparkles size={26}/></span>
-            <p className="mt-5 text-xs font-bold uppercase tracking-[.18em] text-orange-600">Campus Pick-Up</p>
+            <p className="mt-5 text-xs font-bold uppercase tracking-[.18em] text-orange-600">Piklo</p>
             <h2 id="welcome-title" className="mt-2 text-2xl font-extrabold text-[#123b5d]">Welcome, {firstName}!</h2>
             <p className="mt-2 text-sm leading-6 text-slate-500">Order ahead from campus vendors and spend less time waiting. Let’s get you started.</p>
             <button type="button" onClick={() => setShowWelcome(false)} className="mt-6 w-full rounded-xl bg-orange-500 py-3 font-bold text-white transition hover:bg-orange-600">Let’s go</button>

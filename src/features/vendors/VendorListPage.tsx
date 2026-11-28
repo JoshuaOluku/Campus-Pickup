@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { supabase } from '../../lib/supabase/client'
 import { useAuth } from '../auth/AuthContext'
 import { useNavigate, Link } from 'react-router-dom'
-import { Store, Clock, ShoppingBag, Search, MapPin, ArrowRight, UtensilsCrossed, ArrowLeft, Home } from 'lucide-react'
+import { Store, Clock, ShoppingBag, Search, MapPin, ArrowRight, ArrowLeft, Home } from 'lucide-react'
 
 interface Vendor {
   id: string

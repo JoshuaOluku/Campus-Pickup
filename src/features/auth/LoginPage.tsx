@@ -56,8 +56,8 @@ export default function LoginPage() {
         <div className="absolute -right-28 -top-24 h-96 w-96 rounded-full bg-orange-400/20 blur-3xl" />
         <div className="absolute -bottom-32 -left-20 h-96 w-96 rounded-full bg-sky-300/10 blur-3xl" />
         <Link to="/login" className="relative flex items-center gap-3 text-xl font-extrabold tracking-tight">
-          <span className="grid h-11 w-11 place-items-center rounded-2xl bg-orange-500"><GraduationCap size={25} /></span>
-          Campus Pick-Up
+          <img src="/piklo-mark.svg" alt="" className="h-11 w-11 rounded-2xl" />
+          Piklo
         </Link>
         <div className="relative max-w-lg pb-12">
           <p className="mb-5 inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-orange-200">Campus life, made easier</p>
@@ -71,7 +71,7 @@ export default function LoginPage() {
       <section className="flex min-h-screen items-center justify-center px-5 py-10 sm:px-8">
         <div className="w-full max-w-md">
           <div className="mb-8 lg:hidden">
-            <Link to="/login" className="inline-flex items-center gap-2 text-lg font-extrabold text-[#123b5d]"><span className="grid h-10 w-10 place-items-center rounded-xl bg-orange-500 text-white"><GraduationCap size={23} /></span>Campus Pick-Up</Link>
+            <Link to="/login" className="inline-flex items-center gap-2 text-lg font-extrabold text-[#123b5d]"><img src="/piklo-mark.svg" alt="" className="h-10 w-10 rounded-xl" />Piklo</Link>
           </div>
           <div className="mb-8">
             <p className="mb-2 text-sm font-bold uppercase tracking-[0.16em] text-orange-600">{isSignUp ? 'Get started' : 'Welcome back'}</p>
@@ -96,8 +96,8 @@ export default function LoginPage() {
             {notice && <p role="status" className="rounded-xl bg-emerald-50 px-4 py-3 text-sm text-emerald-700">{notice}</p>}
             <button disabled={loading} type="submit" className="flex w-full items-center justify-center gap-2 rounded-xl bg-orange-500 py-3.5 font-bold text-white shadow-lg shadow-orange-500/20 transition hover:bg-orange-600 disabled:cursor-not-allowed disabled:opacity-60">{loading ? 'Please wait...' : isSignUp ? 'Create account' : 'Sign in'} {!loading && <ArrowRight size={18} />}</button>
           </form>
-          {isSignUp && <p className="mt-4 text-xs leading-5 text-slate-400">By creating an account, you agree to use Campus Pick-Up responsibly. You can choose your campus in the next step.</p>}
-          <div className="mt-8 border-t border-slate-200 pt-5 text-center"><a href="https://form.typeform.com/to/HomcqhOf" target="_blank" rel="noreferrer" className="text-sm font-semibold text-[#123b5d] hover:text-orange-600">Share your feedback</a><p className="mt-1 text-xs text-slate-400">Help us make Campus Pick-Up better.</p></div>
+          {isSignUp && <p className="mt-4 text-xs leading-5 text-slate-400">By creating an account, you agree to use Piklo responsibly. You can choose your campus in the next step.</p>}
+          <div className="mt-8 border-t border-slate-200 pt-5 text-center"><a href="https://form.typeform.com/to/HomcqhOf" target="_blank" rel="noreferrer" className="text-sm font-semibold text-[#123b5d] hover:text-orange-600">Share your feedback</a><p className="mt-1 text-xs text-slate-400">Help us make Piklo better.</p></div>
         </div>
       </section>
     </main>

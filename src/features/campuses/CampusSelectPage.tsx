@@ -72,7 +72,7 @@ export default function CampusSelectPage() {
                 </div>
                 <h2 className="mt-4 font-bold text-slate-900">{campus.name}</h2>
                 <p className="mt-1 text-xs text-slate-500">{campus.city}, {campus.state}</p>
-                {!isUnlocked(campus) && <p className="mt-3 flex items-center gap-1.5 text-xs text-slate-500"><Clock size={13}/> We’re working on bringing Campus Pick-Up here.</p>}
+                {!isUnlocked(campus) && <p className="mt-3 flex items-center gap-1.5 text-xs text-slate-500"><Clock size={13}/> We’re working on bringing Piklo here.</p>}
               </button>
             ))}
           </div>}

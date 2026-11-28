@@ -45,7 +45,7 @@ export default function VendorListPage() {
       <div className="bg-white">
         <div className="mx-auto max-w-5xl px-5 pb-7 pt-5 sm:px-8">
           <header className="flex items-center justify-between"><button type="button" onClick={() => navigate(-1)} aria-label="Go back" className="rounded-xl p-2 text-[#123b5d] hover:bg-slate-100"><ArrowLeft size={20}/></button>
-            <Link to="/" aria-label="Home" className="flex items-center gap-2.5 font-extrabold tracking-tight text-[#123b5d]"><Home size={18}/><span className="grid h-10 w-10 place-items-center rounded-xl bg-orange-500 text-white"><UtensilsCrossed size={21}/></span>Campus Pick-Up</Link>
+            <Link to="/" aria-label="Home" className="flex items-center gap-2.5 font-extrabold tracking-tight text-[#123b5d]"><Home size={18}/><img src="/piklo-mark.svg" alt="" className="h-10 w-10 rounded-xl"/>Piklo</Link>
             <Link to="/orders" className="flex items-center gap-2 rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-orange-300 hover:text-orange-600"><ShoppingBag size={17}/> My orders</Link>
           </header>
           <div className="mt-9 grid gap-6 md:grid-cols-[1fr_auto] md:items-end">
